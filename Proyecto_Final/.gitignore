@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# la librería compilada depende de la versión de Python: se genera al compilar
+**/laplace*.so
+**/laplace*.pyd
+# lo que genera el notebook al correr dentro de notebook/ (la versión por scripts ya los tiene)
+notebook/fortran/
+notebook/datos/
+notebook/figuras/
