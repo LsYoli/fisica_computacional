@@ -1,6 +1,6 @@
 # Taller 11: caída con arrastre del aire
 
-Física Computacional (106018C), Semana 11b. Diego Fernando Marín Martínez.
+Física Computacional (106018C), Semana 11b. Luis Arenas.
 
 Solución numérica de dv/dt = g (1 - v²/vt²), con v(0) = 0, mediante Euler, RK2 y RK4. Los métodos están en Fortran y se usan desde Python con F2PY.
 
